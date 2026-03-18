@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=1.5
+h5py>=3.8
+scipy>=1.10
+tqdm>=4.65
+pyarrow>=12
